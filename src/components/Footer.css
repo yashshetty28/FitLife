@@ -1,0 +1,17 @@
+.footer {
+  background: #222;
+  color: #aaa;
+  text-align: center;
+  padding: 1.5rem;
+  margin-top: 3rem;
+  font-size: 0.9rem;
+}
+
+.footer p {
+  margin: 0;
+  letter-spacing: 0.5px;
+}
+
+.footer p strong {
+  color: #56ab2f;
+}
